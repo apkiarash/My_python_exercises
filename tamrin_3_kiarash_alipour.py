@@ -1,0 +1,20 @@
+import numpy as np
+import matplotlib.pyplot as plt
+x=np.linspace(-5,5,500)
+y1=x**3
+plt.figure(figsize=(5,3))
+plt.plot(x,y1,"r--")
+plt.title('plot of x^3')
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.show()
+y2=np.cos(1.2*x)
+y3=np.exp(-x**2)
+plt.figure(figsize=(6,4))
+plt.plot(x,y2,'g--',label='cos(1.2*x)')
+plt.plot(x,y3,"r-",label=('exp(-x^2)'))
+plt.legend()
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.grid(True)
+plt.show()
